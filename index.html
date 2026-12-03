@@ -1,0 +1,1362 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>人体美模特_人体美模特视频官网_人体美模特创作者社区</title>
+<meta name="description" content="人体美模特官方网站，聚焦人体美模特行业的原创高清视频内容生态，汇聚专业人体美模特创作者与品牌，打造值得信赖的品质内容平台。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b0486b'/%3E%3Ccircle cx='32' cy='24' r='9' fill='%23f6e3e9'/%3E%3Cpath d='M14 56c2-13 10-19 18-19s16 6 18 19z' fill='%23f6e3e9'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --plum:#b0486b;
+    --plum-deep:#7d2f49;
+    --plum-soft:#f4e2e8;
+    --blush:#faf4f6;
+    --ink:#2e2229;
+    --ink-soft:#5c4c55;
+    --line:#e7d6dd;
+    --gold:#c08a3e;
+    --card:#ffffff;
+    --shadow:0 10px 30px rgba(125,47,73,.10);
+    --radius:18px;
+    --header-h:112px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    background:var(--blush);
+    color:var(--ink);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;}
+  p{margin:0;}
+  ul{margin:0;padding:0;list-style:none;}
+  button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+  .wrap{width:min(1180px,92%);margin:0 auto;}
+  section{scroll-margin-top:calc(var(--header-h) + 16px);}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+  /* ============ 吸顶区：公告条 + 页头 ============ */
+  .sticky-top{
+    position:sticky;top:0;z-index:100;
+    background:rgba(250,244,246,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .notice-bar{
+    background:linear-gradient(90deg,var(--plum-deep),var(--plum) 55%,#c76a8a);
+    color:#fff;
+    font-size:13.5px;
+    letter-spacing:.3px;
+  }
+  .notice-bar .wrap{
+    display:flex;align-items:center;gap:14px;
+    min-height:38px;padding:7px 0;
+    flex-wrap:wrap;
+  }
+  .notice-tag{
+    flex:0 0 auto;
+    background:rgba(255,255,255,.2);
+    border:1px solid rgba(255,255,255,.45);
+    border-radius:999px;
+    padding:1px 10px;
+    font-size:12px;font-weight:600;
+  }
+  .notice-bar p{font-size:13.5px;flex:1 1 auto;min-width:200px;}
+  .notice-bar a{
+    flex:0 0 auto;font-weight:600;font-size:13px;
+    border-bottom:1px solid rgba(255,255,255,.6);
+    padding-bottom:1px;
+  }
+  .notice-bar a:hover{opacity:.82;}
+
+  header.site-head{background:transparent;}
+  .head-inner{
+    display:flex;align-items:center;gap:22px;
+    min-height:72px;padding:10px 0;
+  }
+  .brand{display:flex;align-items:center;gap:11px;flex:0 0 auto;}
+  .brand-mark{
+    width:42px;height:42px;border-radius:13px;
+    background:linear-gradient(140deg,var(--plum),var(--plum-deep));
+    display:grid;place-items:center;color:#fff;font-weight:800;font-size:19px;
+    box-shadow:0 6px 16px rgba(176,72,107,.35);
+    letter-spacing:.5px;
+  }
+  .brand-name{font-size:19px;font-weight:800;letter-spacing:.5px;color:var(--plum-deep);}
+  .brand-name span{display:block;font-size:11px;font-weight:500;color:var(--ink-soft);letter-spacing:2px;}
+  nav.main-nav{margin-left:auto;}
+  nav.main-nav ul{display:flex;gap:4px;align-items:center;flex-wrap:wrap;}
+  nav.main-nav a{
+    display:inline-block;padding:8px 13px;border-radius:10px;
+    font-size:14.5px;font-weight:500;color:var(--ink-soft);
+    transition:.2s;
+  }
+  nav.main-nav a:hover{background:var(--plum-soft);color:var(--plum-deep);}
+  .head-actions{display:flex;align-items:center;gap:10px;}
+  .search-box{
+    display:flex;align-items:center;gap:6px;
+    background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:5px 6px 5px 14px;
+    transition:.2s;
+  }
+  .search-box:focus-within{border-color:var(--plum);box-shadow:0 0 0 3px rgba(176,72,107,.12);}
+  .search-box input{
+    border:none;outline:none;background:none;
+    width:150px;font-size:13.5px;color:var(--ink);
+  }
+  .search-box input::placeholder{color:#b9a7b0;}
+  .search-box button{
+    background:var(--plum);color:#fff;border-radius:999px;
+    padding:6px 14px;font-size:13px;font-weight:600;transition:.2s;
+  }
+  .search-box button:hover{background:var(--plum-deep);}
+  .btn-submit{
+    background:var(--plum-deep);color:#fff;border-radius:999px;
+    padding:9px 20px;font-size:14px;font-weight:600;transition:.2s;
+    white-space:nowrap;
+  }
+  .btn-submit:hover{background:var(--plum);transform:translateY(-1px);}
+  .nav-toggle{
+    display:none;
+    width:42px;height:42px;border-radius:12px;
+    border:1px solid var(--line);background:#fff;
+    place-items:center;
+  }
+  .nav-toggle span{display:block;width:19px;height:2px;background:var(--plum-deep);position:relative;}
+  .nav-toggle span::before,.nav-toggle span::after{
+    content:"";position:absolute;left:0;width:19px;height:2px;background:var(--plum-deep);
+  }
+  .nav-toggle span::before{top:-6px;}
+  .nav-toggle span::after{top:6px;}
+  .search-feedback{
+    display:none;
+    background:#fff;border:1px solid var(--line);border-top:none;
+    border-radius:0 0 14px 14px;
+    padding:10px 18px;font-size:13.5px;color:var(--ink-soft);
+  }
+  .search-feedback.show{display:block;}
+  .search-feedback b{color:var(--plum-deep);}
+
+  /* ============ 首屏：左文右侧大图 + 数据条 ============ */
+  .hero{padding:52px 0 34px;}
+  .hero-grid{
+    display:grid;
+    grid-template-columns:minmax(0,5fr) minmax(0,4fr);
+    gap:44px;align-items:center;
+  }
+  .hero-eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:12.5px;font-weight:700;letter-spacing:1.6px;
+    color:var(--plum-deep);text-transform:uppercase;
+    background:var(--plum-soft);border-radius:999px;
+    padding:5px 14px;margin-bottom:18px;
+  }
+  .hero-eyebrow::before{
+    content:"";width:7px;height:7px;border-radius:50%;
+    background:var(--plum);
+  }
+  h1{
+    font-size:clamp(30px,4.4vw,52px);
+    letter-spacing:1px;
+    color:var(--ink);
+    margin-bottom:18px;
+  }
+  h1 em{
+    font-style:normal;
+    background:linear-gradient(180deg,transparent 62%,rgba(176,72,107,.28) 62%);
+    padding:0 3px;
+  }
+  .hero-lead{
+    font-size:15.5px;color:var(--ink-soft);margin-bottom:18px;max-width:34em;
+  }
+  .hero-intro{
+    font-size:14.5px;color:var(--ink-soft);
+    border-left:3px solid var(--plum);
+    padding-left:16px;margin-bottom:24px;
+    background:linear-gradient(90deg,rgba(244,226,232,.5),transparent);
+    border-radius:0 10px 10px 0;
+    padding-top:8px;padding-bottom:8px;
+  }
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px;}
+  .btn-primary{
+    background:linear-gradient(135deg,var(--plum),var(--plum-deep));
+    color:#fff;border-radius:12px;padding:12px 26px;
+    font-weight:700;font-size:14.5px;letter-spacing:.5px;
+    box-shadow:0 8px 20px rgba(176,72,107,.32);
+    transition:.22s;
+  }
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(176,72,107,.4);}
+  .btn-ghost{
+    border:1.5px solid var(--plum);color:var(--plum-deep);
+    border-radius:12px;padding:11px 24px;font-weight:600;font-size:14.5px;
+    background:#fff;transition:.22s;
+  }
+  .btn-ghost:hover{background:var(--plum-soft);}
+  .data-strip{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;
+  }
+  .data-cell{
+    background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:13px 15px;
+  }
+  .data-cell strong{
+    display:block;font-size:23px;color:var(--plum-deep);
+    letter-spacing:.5px;line-height:1.2;
+  }
+  .data-cell span{font-size:12.5px;color:var(--ink-soft);}
+  .hero-visual{position:relative;}
+  .hero-visual .frame{
+    border-radius:24px;overflow:hidden;
+    box-shadow:0 26px 60px rgba(125,47,73,.24);
+    border:6px solid #fff;
+    background:#fff;
+  }
+  .hero-visual img{width:100%;aspect-ratio:4/5;object-fit:cover;}
+  .hero-badge{
+    position:absolute;left:-16px;bottom:26px;
+    background:#fff;border-radius:14px;
+    padding:12px 18px;box-shadow:var(--shadow);
+    border-left:4px solid var(--gold);
+    font-size:13px;color:var(--ink-soft);max-width:230px;
+  }
+  .hero-badge b{display:block;color:var(--plum-deep);font-size:14.5px;margin-bottom:2px;}
+
+  /* ============ 通用板块头 ============ */
+  .sec-head{
+    display:flex;align-items:flex-end;justify-content:space-between;
+    gap:20px;flex-wrap:wrap;margin-bottom:26px;
+  }
+  .sec-head h2{
+    font-size:clamp(22px,2.7vw,31px);letter-spacing:.6px;position:relative;padding-left:18px;
+  }
+  .sec-head h2::before{
+    content:"";position:absolute;left:0;top:6px;bottom:6px;width:5px;border-radius:3px;
+    background:linear-gradient(180deg,var(--plum),var(--gold));
+  }
+  .sec-head .sub{font-size:14px;color:var(--ink-soft);margin-top:6px;padding-left:18px;}
+  .sec-head .more-link{
+    font-size:13.5px;font-weight:600;color:var(--plum-deep);
+    border:1px solid var(--line);border-radius:999px;padding:7px 16px;background:#fff;
+    transition:.2s;
+  }
+  .sec-head .more-link:hover{border-color:var(--plum);background:var(--plum-soft);}
+  .sec{padding:44px 0;}
+  .sec-alt{background:linear-gradient(180deg,rgba(244,226,232,.42),rgba(250,244,246,0));}
+
+  /* ============ 焦点 + 视频条目 ============ */
+  .feature-grid{
+    display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr);
+    gap:30px;align-items:start;
+  }
+  .feature-main{
+    background:#fff;border-radius:var(--radius);overflow:hidden;
+    border:1px solid var(--line);box-shadow:var(--shadow);
+    transition:.25s;
+  }
+  .feature-main:hover{transform:translateY(-3px);box-shadow:0 18px 42px rgba(125,47,73,.18);}
+  .feature-main img{width:100%;aspect-ratio:16/9;object-fit:cover;}
+  .feature-main .fbody{padding:22px 24px 24px;}
+  .chip-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;}
+  .chip{
+    font-size:12px;font-weight:600;letter-spacing:.4px;
+    background:var(--plum-soft);color:var(--plum-deep);
+    border-radius:999px;padding:3px 11px;
+  }
+  .chip.gold{background:#f8eedd;color:#8f6220;}
+  .feature-main h3{font-size:21px;margin-bottom:9px;letter-spacing:.4px;}
+  .feature-main .fdesc{font-size:14px;color:var(--ink-soft);margin-bottom:14px;}
+  .meta-line{
+    display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+    font-size:12.5px;color:#8d7a83;margin-bottom:16px;
+  }
+  .meta-line span{display:inline-flex;align-items:center;gap:4px;}
+  .post-actions{display:flex;gap:10px;flex-wrap:wrap;}
+  .act-btn{
+    display:inline-flex;align-items:center;gap:6px;
+    border:1px solid var(--line);border-radius:999px;
+    padding:6px 14px;font-size:13px;color:var(--ink-soft);
+    background:#fff;transition:.2s;
+  }
+  .act-btn:hover{border-color:var(--plum);color:var(--plum-deep);}
+  .act-btn.liked{background:var(--plum);border-color:var(--plum);color:#fff;}
+  .act-btn.saved{background:#f8eedd;border-color:var(--gold);color:#8f6220;}
+  .video-list{display:flex;flex-direction:column;gap:14px;}
+  .v-item{
+    background:#fff;border:1px solid var(--line);border-radius:15px;
+    padding:16px 18px;transition:.22s;
+  }
+  .v-item:hover{border-color:#f0c9d6;transform:translateX(3px);box-shadow:0 8px 20px rgba(125,47,73,.09);}
+  .v-item h4{font-size:15.5px;margin-bottom:6px;letter-spacing:.2px;}
+  .v-item p{font-size:13px;color:var(--ink-soft);margin-bottom:10px;}
+  .v-tags{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:10px;}
+  .v-tags i{
+    font-style:normal;font-size:11.5px;color:var(--plum-deep);
+    background:#fbf0f4;border-radius:6px;padding:1px 8px;
+  }
+  .v-foot{
+    display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+    font-size:12px;color:#8d7a83;
+  }
+  .v-foot .author{color:var(--plum-deep);font-weight:600;}
+  .v-foot .acts{margin-left:auto;display:flex;gap:6px;}
+  .mini-btn{
+    border:1px solid var(--line);border-radius:8px;padding:3px 9px;
+    font-size:12px;color:var(--ink-soft);background:#fff;transition:.18s;
+  }
+  .mini-btn:hover{border-color:var(--plum);color:var(--plum-deep);}
+  .mini-btn.on{background:var(--plum);border-color:var(--plum);color:#fff;}
+
+  /* ============ 关键词解析 ============ */
+  .analysis{
+    background:#fff;border-radius:22px;border:1px solid var(--line);
+    padding:34px clamp(20px,3.4vw,44px);box-shadow:var(--shadow);
+  }
+  .analysis h3{font-size:19px;margin:26px 0 10px;color:var(--plum-deep);letter-spacing:.4px;}
+  .analysis h3:first-of-type{margin-top:18px;}
+  .analysis p{font-size:14.5px;color:var(--ink-soft);margin-bottom:12px;text-align:justify;}
+  .analysis p b{color:var(--plum-deep);}
+  .ana-fig{
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0 6px;
+  }
+  .ana-fig figure{margin:0;background:var(--blush);border-radius:14px;overflow:hidden;border:1px solid var(--line);}
+  .ana-fig img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+  .ana-fig figcaption{font-size:12.5px;color:var(--ink-soft);padding:9px 13px;}
+
+  /* ============ 专题 ============ */
+  .topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;}
+  .topic-card{
+    background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+    padding:22px;display:flex;flex-direction:column;gap:12px;transition:.24s;
+  }
+  .topic-card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(125,47,73,.14);border-color:#efc6d4;}
+  .topic-card h3{font-size:17.5px;letter-spacing:.3px;}
+  .topic-card .tstate{
+    display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;
+    color:#8f6220;background:#f8eedd;border-radius:999px;padding:3px 11px;width:fit-content;
+  }
+  .topic-card .tstate.live{color:#2f6b4f;background:#e2f1e9;}
+  .topic-card .tstate::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;}
+  .topic-card .tdesc{font-size:13.5px;color:var(--ink-soft);}
+  .topic-card ul{display:flex;flex-direction:column;gap:8px;margin-top:2px;}
+  .topic-card li{
+    font-size:13px;color:var(--ink-soft);padding-left:16px;position:relative;
+    border-top:1px dashed var(--line);padding-top:8px;
+  }
+  .topic-card li:first-child{border-top:none;padding-top:0;}
+  .topic-card li::before{
+    content:"";position:absolute;left:0;top:15px;width:6px;height:6px;border-radius:2px;
+    background:var(--plum);opacity:.6;
+  }
+  .topic-card li:first-child::before{top:7px;}
+  .topic-card li b{color:var(--ink);font-weight:600;}
+
+  /* ============ 作者区：双列简介 ============ */
+  .author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;}
+  .author-card{
+    background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+    padding:22px;display:flex;gap:16px;transition:.24s;
+  }
+  .author-card:hover{border-color:#efc6d4;box-shadow:0 12px 28px rgba(125,47,73,.12);}
+  .avatar{
+    flex:0 0 auto;width:64px;height:64px;border-radius:50%;
+    display:grid;place-items:center;font-weight:800;font-size:20px;color:#fff;
+    letter-spacing:1px;position:relative;
+  }
+  .avatar::after{
+    content:"";position:absolute;inset:-4px;border-radius:50%;
+    border:2px solid rgba(176,72,107,.28);
+  }
+  .av1{background:linear-gradient(140deg,#b0486b,#7d2f49);}
+  .av2{background:linear-gradient(140deg,#c08a3e,#8f6220);}
+  .av3{background:linear-gradient(140deg,#6d5a8f,#43365e);}
+  .av4{background:linear-gradient(140deg,#4d7a72,#2f504a);}
+  .av5{background:linear-gradient(140deg,#b0603a,#7d3e22);}
+  .av6{background:linear-gradient(140deg,#5a6d9c,#34405f);}
+  .author-body h3{font-size:16.5px;margin-bottom:5px;}
+  .author-body h3 small{
+    font-size:12px;font-weight:500;color:var(--ink-soft);margin-left:8px;letter-spacing:.3px;
+  }
+  .author-stats{
+    display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-soft);margin-bottom:8px;
+  }
+  .author-stats b{color:var(--plum-deep);font-size:13px;}
+  .author-body p{font-size:13px;color:var(--ink-soft);}
+  .author-more{
+    margin-top:10px;font-size:12.5px;font-weight:600;color:var(--plum-deep);
+    border-bottom:1px dashed rgba(125,47,73,.4);width:fit-content;
+  }
+  .author-more:hover{color:var(--plum);}
+
+  /* ============ 评价：双列短评 ============ */
+  .cmt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
+  .cmt-card{
+    background:#fff;border:1px solid var(--line);border-radius:15px;
+    padding:18px 20px;display:flex;flex-direction:column;gap:9px;
+    transition:.2s;
+  }
+  .cmt-card:hover{border-color:#efc6d4;background:#fffdfd;}
+  .cmt-top{display:flex;align-items:center;gap:10px;}
+  .cmt-av{
+    width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+    color:#fff;font-size:13px;font-weight:700;flex:0 0 auto;
+  }
+  .cmt-top strong{font-size:13.5px;}
+  .cmt-top time{font-size:11.5px;color:#a2919a;margin-left:auto;}
+  .cmt-card p{font-size:13.5px;color:var(--ink-soft);}
+  .cmt-card .score{font-size:12.5px;color:var(--gold);letter-spacing:2px;}
+  .cmt-card .score b{color:var(--plum-deep);font-style:normal;letter-spacing:0;}
+
+  /* ============ 企业动态 ============ */
+  .news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+  .news-item{
+    background:#fff;border-radius:15px;border:1px solid var(--line);
+    padding:20px;border-top:4px solid var(--plum);
+    transition:.22s;
+  }
+  .news-item:nth-child(2){border-top-color:var(--gold);}
+  .news-item:nth-child(3){border-top-color:#6d5a8f;}
+  .news-item:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(125,47,73,.12);}
+  .news-item time{font-size:12px;color:#a2919a;letter-spacing:.4px;}
+  .news-item h3{font-size:15.5px;margin:7px 0 8px;}
+  .news-item p{font-size:13px;color:var(--ink-soft);}
+
+  /* ============ FAQ ============ */
+  .faq-list{display:flex;flex-direction:column;gap:12px;max-width:920px;margin:0 auto;}
+  .faq-list details{
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:4px 20px;transition:.2s;
+  }
+  .faq-list details[open]{border-color:#efc6d4;box-shadow:0 8px 22px rgba(125,47,73,.08);}
+  .faq-list summary{
+    cursor:pointer;list-style:none;font-size:15px;font-weight:600;
+    padding:13px 30px 13px 0;position:relative;letter-spacing:.2px;
+  }
+  .faq-list summary::-webkit-details-marker{display:none;}
+  .faq-list summary::after{
+    content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);
+    font-size:20px;color:var(--plum);font-weight:400;transition:.2s;
+  }
+  .faq-list details[open] summary::after{content:"–";}
+  .faq-list details p{
+    font-size:13.5px;color:var(--ink-soft);padding:0 0 15px;margin:0;
+    border-top:1px dashed var(--line);padding-top:12px;
+  }
+
+  /* ============ 合作墙 ============ */
+  .partner-wall{
+    display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;
+  }
+  .partner{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    min-height:74px;display:grid;place-items:center;
+    font-size:14px;font-weight:700;letter-spacing:1px;color:var(--ink-soft);
+    transition:.2s;
+  }
+  .partner:hover{border-color:var(--plum);color:var(--plum-deep);background:var(--plum-soft);}
+
+  /* ============ 页脚 ============ */
+  footer{
+    background:linear-gradient(160deg,#2e2229,#432c38 60%,#5a3547);
+    color:#e6d5dd;margin-top:26px;
+  }
+  .footer-main{
+    display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:34px;
+    padding:52px 0 34px;
+  }
+  .footer-brand .brand-name{color:#fff;}
+  .footer-brand .brand-name span{color:#c3a9b5;}
+  .footer-brand p{font-size:13px;color:#c3a9b5;margin-top:16px;max-width:30em;line-height:1.9;}
+  .footer-col h4{font-size:14px;color:#fff;margin-bottom:14px;letter-spacing:1px;}
+  .footer-col li{margin-bottom:9px;}
+  .footer-col a{font-size:13px;color:#c3a9b5;transition:.2s;}
+  .footer-col a:hover{color:#f4e2e8;}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.12);
+    padding:18px 0 26px;font-size:12.5px;color:#a9909c;
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  }
+  .footer-bottom a{color:#c3a9b5;}
+  .footer-bottom a:hover{color:#fff;}
+
+  /* ============ Toast / 弹窗 ============ */
+  .toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+    background:rgba(46,34,41,.94);color:#fff;font-size:13.5px;
+    padding:11px 22px;border-radius:999px;z-index:300;
+    opacity:0;pointer-events:none;transition:.28s;letter-spacing:.4px;
+    box-shadow:0 12px 30px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(46,34,41,.5);
+    display:none;place-items:center;z-index:400;padding:20px;
+  }
+  .modal-mask.show{display:grid;}
+  .modal{
+    background:#fff;border-radius:20px;max-width:520px;width:100%;
+    padding:28px;box-shadow:0 30px 70px rgba(0,0,0,.3);
+    animation:pop .26s ease;
+    max-height:86vh;overflow:auto;
+  }
+  @keyframes pop{from{transform:translateY(16px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+  .modal h3{font-size:19px;margin-bottom:8px;color:var(--plum-deep);}
+  .modal p.mhint{font-size:13.5px;color:var(--ink-soft);margin-bottom:16px;}
+  .modal .field{margin-bottom:12px;}
+  .modal label{display:block;font-size:13px;font-weight:600;margin-bottom:5px;}
+  .modal input,.modal textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;
+    padding:9px 12px;font-size:13.5px;font-family:inherit;color:var(--ink);
+    outline:none;background:var(--blush);
+  }
+  .modal input:focus,.modal textarea:focus{border-color:var(--plum);background:#fff;}
+  .modal .modal-btns{display:flex;gap:10px;justify-content:flex-end;margin-top:18px;}
+  .modal .close-x{
+    float:right;font-size:22px;line-height:1;color:#b9a7b0;margin-top:-4px;
+  }
+  .modal .close-x:hover{color:var(--plum-deep);}
+  .share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px;}
+  .share-row button{
+    border:1px solid var(--line);border-radius:10px;padding:8px 16px;
+    font-size:13px;font-weight:600;color:var(--ink-soft);background:#fff;transition:.2s;
+  }
+  .share-row button:hover{border-color:var(--plum);color:var(--plum-deep);background:var(--plum-soft);}
+
+  /* 回到顶部 */
+  .to-top{
+    position:fixed;right:22px;bottom:24px;width:46px;height:46px;
+    border-radius:50%;background:var(--plum-deep);color:#fff;
+    display:grid;place-items:center;font-size:18px;
+    box-shadow:0 10px 24px rgba(125,47,73,.35);
+    opacity:0;pointer-events:none;transition:.28s;z-index:150;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{background:var(--plum);}
+
+  /* ============ 响应式 ============ */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:minmax(0,1fr);gap:30px;}
+    .hero-visual{max-width:520px;}
+    .feature-grid{grid-template-columns:minmax(0,1fr);}
+    .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .news-grid{grid-template-columns:minmax(0,1fr);}
+    .footer-main{grid-template-columns:1fr 1fr;}
+    .partner-wall{grid-template-columns:repeat(2,minmax(0,1fr));}
+  }
+  @media (max-width:820px){
+    :root{--header-h:auto;}
+    .head-inner{flex-wrap:wrap;gap:12px;}
+    nav.main-nav{
+      order:5;width:100%;margin-left:0;display:none;
+      border-top:1px solid var(--line);padding-top:8px;
+    }
+    nav.main-nav.open{display:block;}
+    nav.main-nav ul{flex-direction:column;align-items:stretch;gap:2px;}
+    nav.main-nav a{padding:10px 12px;}
+    .head-actions{margin-left:auto;}
+    .search-box input{width:116px;}
+    .nav-toggle{display:grid;}
+    .btn-submit.head{display:none;}
+    .author-grid{grid-template-columns:minmax(0,1fr);}
+    .cmt-grid{grid-template-columns:minmax(0,1fr);}
+    .ana-fig{grid-template-columns:minmax(0,1fr);}
+    .data-strip{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;}
+    .data-cell{padding:10px;}
+    .data-cell strong{font-size:18px;}
+    .hero-badge{left:6px;bottom:10px;max-width:200px;padding:9px 13px;}
+  }
+  @media (max-width:560px){
+    .topic-grid{grid-template-columns:minmax(0,1fr);}
+    .footer-main{grid-template-columns:minmax(0,1fr);gap:24px;}
+    .search-box{padding-left:10px;}
+    .search-box input{width:92px;}
+    .search-box button{padding:5px 11px;font-size:12px;}
+    .author-card{flex-direction:column;}
+    .partner-wall{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .hero{padding-top:34px;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ===== S1 公告条 + 页头（吸顶） ===== -->
+<div class="sticky-top">
+  <div class="notice-bar">
+    <div class="wrap">
+      <span class="notice-tag">官方发布</span>
+      <p>「身体叙事·2026 影像季」征片通道已开启，新增 3 个高清投稿单元与创作者扶持名额。</p>
+      <a href="#topics">查看企划 →</a>
+    </div>
+  </div>
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="brand" href="#top" aria-label="形体叙事 人体美模特官网首页">
+        <span class="brand-mark" aria-hidden="true">形</span>
+        <span class="brand-name">形体叙事<span>BODY NARRATIVE</span></span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#features">精品内容</a></li>
+          <li><a href="#analysis">关键词解析</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </nav>
+      <div class="head-actions">
+        <div class="search-box" role="search">
+          <input type="search" id="siteSearch" placeholder="搜索创作者 / 作品" aria-label="站内搜索">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <button type="button" class="btn-submit head" id="submitTop">投稿</button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">
+          <span></span>
+        </button>
+      </div>
+    </div>
+    <div class="wrap"><div class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></div></div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- ===== S2 品牌首屏 ===== -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="hero-eyebrow">官方网站 · 人体美模特内容平台</span>
+        <h1 id="heroTitle">人体美<em>模特</em>的形体叙事平台</h1>
+        <p class="hero-lead">专业、正版、高清的人体美模特影像社区，我们以镜头记录身体与光线的对话，也用规则与尊重守护每一位出镜者的表达。</p>
+        <p class="hero-intro">作为深耕人体美模特垂直领域的企业，形体叙事官方网站致力于为创作者与品牌搭建高品质内容生态。平台以原创高清视频为核心，提供规范拍摄指引、作品发布与商业合作通道，并持续运营社区评审与创作者扶持计划，让人体美模特这一行业被更专业地理解。</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#features">观看精品内容</a>
+          <a class="btn-ghost" href="#authors">认识创作者</a>
+          <button type="button" class="btn-ghost" id="heroSubmit">上传作品</button>
+        </div>
+        <div class="data-strip">
+          <div class="data-cell"><strong>2,860<span style="font-size:13px;">+</span></strong><span>原创高清作品</span></div>
+          <div class="data-cell"><strong>186</strong><span>签约创作者</span></div>
+          <div class="data-cell"><strong>98.2%</strong><span>社区口碑好评</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 1000'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f4e2e8'/%3E%3Cstop offset='1' stop-color='%23e4c3d1'/%3E%3C/linearGradient%3E%3ClinearGradient id='sk' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23d8a6b6'/%3E%3Cstop offset='1' stop-color='%23b0486b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='1000' fill='url(%23bg)'/%3E%3Ccircle cx='620' cy='220' r='150' fill='%23fff' opacity='.5'/%3E%3Ccircle cx='170' cy='760' r='210' fill='%23fff' opacity='.32'/%3E%3Cpath d='M400 250c40 0 70 34 70 80s-26 86-70 86-70-40-70-86 30-80 70-80z' fill='url(%23sk)'/%3E%3Cpath d='M400 440c96 0 168 66 190 210 6 42 10 104 10 150H200c0-46 4-108 10-150 22-144 94-210 190-210z' fill='url(%23sk)' opacity='.92'/%3E%3Cpath d='M330 470c22 26 44 40 70 40s48-14 70-40' stroke='%23fff' stroke-width='5' fill='none' opacity='.55'/%3E%3Cpath d='M0 1000 L800 1000 L800 900 C600 840 200 840 0 900 Z' fill='%237d2f49' opacity='.75'/%3E%3Cg fill='%23ffffff' opacity='.85'%3E%3Ccircle cx='130' cy='140' r='6'/%3E%3Ccircle cx='180' cy='200' r='4'/%3E%3Ccircle cx='700' cy='560' r='5'/%3E%3Ccircle cx='660' cy='620' r='3'/%3E%3C/g%3E%3Cpath d='M120 420h130' stroke='%23fff' stroke-width='4' opacity='.7'/%3E%3Cpath d='M120 450h80' stroke='%23fff' stroke-width='4' opacity='.5'/%3E%3C/svg%3E" alt="人体美模特在柔光棚内以侧身姿态演绎形体线条的官方主视觉" width="800" height="1000">
+        </div>
+        <div class="hero-badge">
+          <b>光影形体工作坊</b>
+          第 12 期开放报名，专业布光与姿态指导全程实录。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S3 焦点 + 视频条目 ===== -->
+  <section class="sec sec-alt" id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="featTitle">精品内容 · 人体美模特视频推荐</h2>
+          <p class="sub">平台编辑部每周精选原创高清作品，重点内容配图展示，其余以文字索引形式呈现。</p>
+        </div>
+        <a class="more-link" href="#analysis">了解平台标准 →</a>
+      </div>
+
+      <div class="feature-grid">
+        <!-- 焦点大图 -->
+        <article class="feature-main">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 540'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232e2229'/%3E%3Cstop offset='1' stop-color='%235a3547'/%3E%3C/linearGradient%3E%3ClinearGradient id='b' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%23f4e2e8'/%3E%3Cstop offset='1' stop-color='%23c08a3e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='960' height='540' fill='url(%23a)'/%3E%3Crect x='560' y='60' width='340' height='420' fill='%23f4e2e8' opacity='.1'/%3E%3Ccircle cx='300' cy='220' r='86' fill='url(%23b)' opacity='.85'/%3E%3Cpath d='M300 320c80 0 142 48 168 160H132c26-112 88-160 168-160z' fill='url(%23b)' opacity='.75'/%3E%3Cpath d='M600 420 L920 420' stroke='%23c08a3e' stroke-width='3' opacity='.7'/%3E%3Cpath d='M600 448 L840 448' stroke='%23f4e2e8' stroke-width='2' opacity='.4'/%3E%3Cg fill='%23f4e2e8' opacity='.8'%3E%3Crect x='620' y='120' width='200' height='8' rx='4'/%3E%3Crect x='620' y='146' width='140' height='8' rx='4' opacity='.6'/%3E%3C/g%3E%3C/svg%3E" alt="人体美模特棚拍教学视频中模特在暗场被侧光勾出轮廓的画面" width="960" height="540">
+          <div class="fbody">
+            <div class="chip-row">
+              <span class="chip">焦点推荐</span>
+              <span class="chip gold">棚拍教学</span>
+              <span class="chip">高清正版</span>
+            </div>
+            <h3>侧光与轮廓：人体美模特棚拍布光完整拆解</h3>
+            <p class="fdesc">从主灯位置、反光板角度到模特呼吸节奏，用三段实拍逐一验证“轮廓光如何让形体在画面里立起来”，并给出可直接照做的布光参数表。</p>
+            <div class="meta-line">
+              <span>创作者 · 苏砚</span>
+              <span>播放 12.8 万</span>
+              <span>收藏 6,412</span>
+              <span>更新 2026-11-26</span>
+            </div>
+            <div class="post-actions">
+              <button type="button" class="act-btn like-btn" data-count="2418">♡ 点赞 <b>2,418</b></button>
+              <button type="button" class="act-btn save-btn">♢ 收藏</button>
+              <button type="button" class="act-btn" data-share="侧光与轮廓：人体美模特棚拍布光完整拆解">分享</button>
+              <button type="button" class="act-btn" data-comment="侧光与轮廓：人体美模特棚拍布光完整拆解">评论</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 视频文字列表 -->
+        <div class="video-list">
+          <article class="v-item">
+            <h4>站姿的十二种重心分配：人体美模特基础形体训练</h4>
+            <p>用一面落地镜讲清重心、肩线与骨盆的关系，附每日 8 分钟训练清单。</p>
+            <div class="v-tags"><i>基础训练</i><i>经验分享</i></div>
+            <div class="v-foot">
+              <span class="author">林鹤</span><span>播放 8.4 万</span><span>赞 1,902</span>
+              <span class="acts">
+                <button type="button" class="mini-btn like-btn" data-count="1902">点赞</button>
+                <button type="button" class="mini-btn save-btn">收藏</button>
+              </span>
+            </div>
+          </article>
+          <article class="v-item">
+            <h4>从脚本到成片：一支形体短片的三天工作流</h4>
+            <p>拍摄日程、场地协调、模特与摄影的沟通话术全公开，含分镜模板。</p>
+            <div class="v-tags"><i>创作幕后</i><i>实用技巧</i></div>
+            <div class="v-foot">
+              <span class="author">周见山</span><span>播放 6.1 万</span><span>赞 1,344</span>
+              <span class="acts">
+                <button type="button" class="mini-btn like-btn" data-count="1344">点赞</button>
+                <button type="button" class="mini-btn save-btn">收藏</button>
+              </span>
+            </div>
+          </article>
+          <article class="v-item">
+            <h4>姿态与情绪：人体美模特镜头前的表达课</h4>
+            <p>拆解“松弛感”的四个可训练动作，解决镜头前僵硬与表情管理难题。</p>
+            <div class="v-tags"><i>深度测评</i><i>情感故事</i></div>
+            <div class="v-foot">
+              <span class="author">林知夏</span><span>播放 5.7 万</span><span>赞 1,120</span>
+              <span class="acts">
+                <button type="button" class="mini-btn like-btn" data-count="1120">点赞</button>
+                <button type="button" class="mini-btn save-btn">收藏</button>
+              </span>
+            </div>
+          </article>
+          <article class="v-item">
+            <h4>城市天台的光线实验：自然光形体短片随记</h4>
+            <p>日落前 40 分钟的黄金光线怎么用，实地测光数据与成品对照。</p>
+            <div class="v-tags"><i>城市探索</i><i>治愈影像</i></div>
+            <div class="v-foot">
+              <span class="author">沈屿</span><span>播放 4.9 万</span><span>赞 986</span>
+              <span class="acts">
+                <button type="button" class="mini-btn like-btn" data-count="986">点赞</button>
+                <button type="button" class="mini-btn save-btn">收藏</button>
+              </span>
+            </div>
+          </article>
+          <article class="v-item">
+            <h4>黑白影调的取舍：人体美模特形体摄影后期思路</h4>
+            <p>对比四种灰度曲线，讲清“高级感”背后的对比度与噪点控制。</p>
+            <div class="v-tags"><i>教程干货</i><i>艺术美学</i></div>
+            <div class="v-foot">
+              <span class="author">谈一白</span><span>播放 3.8 万</span><span>赞 742</span>
+              <span class="acts">
+                <button type="button" class="mini-btn like-btn" data-count="742">点赞</button>
+                <button type="button" class="mini-btn save-btn">收藏</button>
+              </span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 关键词解析（正文 ≥800 字） ===== -->
+  <section class="sec" id="analysis" aria-labelledby="anaTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="anaTitle">关键词解析：人体美模特到底是什么</h2>
+          <p class="sub">平台编辑部整理，帮助观众、创作者与合作品牌建立共同的行业理解。</p>
+        </div>
+      </div>
+      <div class="analysis">
+        <p>在形体叙事官方网站的搜索后台，“人体美模特”是过去一年增长最快的检索词之一。它并不是一个含糊的审美标签，而是一类有明确工作内容、明确协作流程、也需要明确职业伦理的影像职业。理解这个词，最直接的方式是把它拆成三个层次：<b>职业身份</b>、<b>影像语言</b>与<b>行业规范</b>。这也是我们在平台内容分区、投稿审核与合作洽谈中反复使用的一套框架。</p>
+
+        <h3>一、职业身份：不只是“站在镜头前”</h3>
+        <p>人体美模特的核心工作是<b>用身体完成一次视觉表达</b>。实际拍摄中，这至少包含四件事：与摄影师共同确认主题与画面意图；根据光线与镜头焦段调整姿态与重心；在连续拍摄中管理体能、皮肤状态与情绪；以及在成片阶段参与筛选与表达边界的确认。一场标准的棚拍通常持续 4 到 6 小时，中间需要至少两次休息与补光调整。平台上的形体短片、棚拍教学、幕后记录，记录的正是这些被镜头之外的细节。</p>
+        <p>因此，我们在内容规范里把“人体美模特”与“普通平面模特”区分开来：前者更强调<b>形体的线条感与姿态叙事</b>，动作幅度小、留白多、依赖光影塑造体块；后者往往服务于具体商品与商业场景。这个区分直接影响了平台的作品分类——形体叙事类作品默认带有更长的镜头停留与更慢的剪辑节奏。</p>
+
+        <h3>二、影像语言：光线、留白与节奏</h3>
+        <p>人体美模特的影像语言，可以用三个关键词概括。<b>光线</b>决定形体的立体程度：侧光勾轮廓，顶光压体积，柔光箱与反光板的距离差 30 厘米，画面气质就会明显变化。<b>留白</b>决定观看的心理距离：画面中人物占比超过七成，容易变成单纯的身体展示；控制在四到六成，观众才有空间去读姿态里的情绪。<b>节奏</b>决定作品的耐看度：形体短片普遍采用长镜头与慢切，平均单镜头时长在 4 秒以上，让观众有时间跟随呼吸。</p>
+        <p>平台在 2026 年的内容评审中引入了一套可量化的参考维度：主光方向、剪影占比、镜头焦段、单镜头时长与色温分布。这不是为了把创作变成公式，而是让新入行的创作者有一个可以对照的起点。我们发现，当创作者能清楚说出“我为什么用 85mm 而不是 35mm”，作品的说服力会显著提升。</p>
+
+        <div class="ana-fig">
+          <figure>
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23faf4f6'/%3E%3Cstop offset='1' stop-color='%23e4c3d1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='400' fill='url(%23g1)'/%3E%3Cpath d='M60 60 L300 60 L300 340 L60 340 Z' fill='%23ffffff' opacity='.55'/%3E%3Cpath d='M90 80 L150 200 L90 320' stroke='%23b0486b' stroke-width='3' fill='none'/%3E%3Cpath d='M150 200 L270 200' stroke='%23b0486b' stroke-width='2' stroke-dasharray='6 5'/%3E%3Ccircle cx='430' cy='160' r='58' fill='%23d8a6b6'/%3E%3Cpath d='M430 228c46 0 82 32 96 102H334c14-70 50-102 96-102z' fill='%23b0486b' opacity='.85'/%3E%3Cpath d='M356 330 L560 330' stroke='%23c08a3e' stroke-width='3' opacity='.8'/%3E%3C/g%3E%3C/svg%3E" alt="人体美模特侧光布光示意：主灯角度与模特所在位置的关系图" width="640" height="400">
+            <figcaption>侧光布光示意：主灯 45°、模特转向 15°，轮廓线与投影同时成立。</figcaption>
+          </figure>
+          <figure>
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Crect width='640' height='400' fill='%232e2229'/%3E%3Cg fill='%23f4e2e8'%3E%3Crect x='40' y='40' width='150' height='6' rx='3'/%3E%3Crect x='40' y='64' width='96' height='6' rx='3' opacity='.55'/%3E%3C/g%3E%3Cg stroke='%23c08a3e' stroke-width='2' opacity='.85' fill='none'%3E%3Cpath d='M60 340 C160 300 200 180 300 200 S460 320 580 220'/%3E%3Ccircle cx='300' cy='200' r='7' fill='%23c08a3e'/%3E%3Ccircle cx='180' cy='268' r='5' fill='%23f4e2e8'/%3E%3Ccircle cx='460' cy='272' r='5' fill='%23f4e2e8'/%3E%3C/g%3E%3Cg fill='%23f4e2e8' opacity='.7'%3E%3Crect x='60' y='360' width='60' height='4'/%3E%3Crect x='140' y='360' width='100' height='4'/%3E%3Crect x='260' y='360' width='70' height='4'/%3E%3C/g%3E%3C/svg%3E" alt="人体美模特形体短片节奏曲线示意：单镜头时长与情绪起伏的对应关系" width="640" height="400">
+            <figcaption>节奏曲线示意：四次呼吸停顿，对应成片里的四个长镜头落点。</figcaption>
+          </figure>
+        </div>
+
+        <h3>三、行业规范：尊重是所有表达的前提</h3>
+        <p>人体美模特这个行业长期被误解，很大一部分原因在于边界模糊。我们把平台规范总结为四条：<b>一是知情同意</b>，拍摄主题、使用范围、发布平台须在开拍前书面确认；<b>二是分级呈现</b>，平台对形体类作品设置统一的呈现分级，避免以“艺术”之名越界；<b>三是分工透明</b>，创作者须在作品页标注摄影、模特、灯光与后期署名，让协作可被追溯；<b>四是申诉通道</b>，出镜者与观众都可以对成片提出异议，审核团队在 48 小时内响应。</p>
+        <p>规范不是创作的敌人。恰恰相反，清晰的边界让创作者敢于在光线、构图与叙事上走得更远。过去一年，平台上有 62% 的形体类精品内容来自主动了解并遵守规范的新创作者，这一比例说明：<b>专业与尊重，是这个行业真正的增长引擎</b>。作为持续运营这一垂直领域的企业，我们愿意把标准公开、把流程透明、把社区做厚，让人体美模特的内容生态在真实与温暖中成长。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S4 专题企划 ===== -->
+  <section class="sec sec-alt" id="topics" aria-labelledby="topicTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="topicTitle">专题企划 · 人体美模特影像季</h2>
+          <p class="sub">每季围绕一个具体命题征集作品，创作者可报名参与，观众可投票支持。</p>
+        </div>
+        <button type="button" class="more-link" id="joinTopic">报名参与 →</button>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card">
+          <span class="tstate live">征集中</span>
+          <h3>身体与光：45° 侧光再创作</h3>
+          <p class="tdesc">限定使用单光源，用一次侧光练习讲清形体的体积与情绪，提交 90 秒短片或 6 张成片。</p>
+          <ul>
+            <li><b>布光作业</b> 单灯 45° 的三种变体示范</li>
+            <li><b>姿态练习</b> 重心转移与肩线控制的对照</li>
+            <li><b>评审直播</b> 摄影指导逐帧点评投稿作品</li>
+          </ul>
+        </article>
+        <article class="topic-card">
+          <span class="tstate">已开播</span>
+          <h3>真实的形体：不修图的勇气</h3>
+          <p class="tdesc">邀请六位人体美模特与三位摄影师对谈，讨论镜头下的身体自洽与表达边界。</p>
+          <ul>
+            <li><b>访谈正片</b> 三位模特讲述第一次拍摄经历</li>
+            <li><b>幕后纪录</b> 无修图拍摄流程全公开</li>
+            <li><b>观众提问</b> 收集 120 个问题现场回应</li>
+          </ul>
+        </article>
+        <article class="topic-card">
+          <span class="tstate">预告</span>
+          <h3>城市形体地图：天台与旧厂房</h3>
+          <p class="tdesc">以城市空间为背景，寻找自然光与建筑结构之间的形体叙事，共 8 期实地拍摄。</p>
+          <ul>
+            <li><b>场地勘景</b> 4 处高性价比取景点位</li>
+            <li><b>自然光实测</b> 日落前后 40 分钟数据</li>
+            <li><b>成片展映</b> 线下观影与创作者交流</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S5 创作者矩阵（双列简介） ===== -->
+  <section class="sec" id="authors" aria-labelledby="authorTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="authorTitle">创作者矩阵 · 值得信赖的形体表达者</h2>
+          <p class="sub">平台签约与特邀创作者，覆盖布光、姿态、后期、策展等方向，均可查看主页与合作方式。</p>
+        </div>
+      </div>
+      <div class="author-grid" id="authorGrid">
+        <article class="author-card">
+          <div class="avatar av1" aria-hidden="true">苏砚</div>
+          <div class="author-body">
+            <h3>苏砚 <small>形体摄影 / 布光</small></h3>
+            <div class="author-stats"><span>作品 <b>86</b></span><span>粉丝 <b>9.2 万</b></span></div>
+            <p>前商业影棚灯光师，专注单光源形体塑造。习惯先画光位图再开拍，课程以参数准确、步骤清晰著称，是平台棚拍教学系列的主力创作者。</p>
+            <button type="button" class="author-more author-pop" data-author="苏砚">查看作者档案</button>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar av2" aria-hidden="true">鹤</div>
+          <div class="author-body">
+            <h3>林鹤 <small>姿态训练 / 模特指导</small></h3>
+            <div class="author-stats"><span>作品 <b>64</b></span><span>粉丝 <b>7.6 万</b></span></div>
+            <p>从事形体训练指导九年，擅长把抽象的姿态要求拆成可重复的日常练习，课程强调呼吸与重心的配合，被观众称为“能跟着做的教学”。</p>
+            <button type="button" class="author-more author-pop" data-author="林鹤">查看作者档案</button>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar av3" aria-hidden="true">山</div>
+          <div class="author-body">
+            <h3>周见山 <small>导演 / 幕后记录</small></h3>
+            <div class="author-stats"><span>作品 <b>52</b></span><span>粉丝 <b>5.9 万</b></span></div>
+            <p>独立短片导演，擅长用幕后纪录呈现一支形体短片从企划到成片的完整路径。作品节奏克制，访谈内容真实，是平台行业观察栏目的常驻作者。</p>
+            <button type="button" class="author-more author-pop" data-author="周见山">查看作者档案</button>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar av4" aria-hidden="true">屿</div>
+          <div class="author-body">
+            <h3>沈屿 <small>自然光 / 城市探索</small></h3>
+            <div class="author-stats"><span>作品 <b>47</b></span><span>粉丝 <b>4.4 万</b></span></div>
+            <p>常年在天台与旧厂房之间寻找光线的城市记录者。习惯标注拍摄时间与天气数据，让每一条自然光形体影像都能被其他人复现与学习。</p>
+            <button type="button" class="author-more author-pop" data-author="沈屿">查看作者档案</button>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar av5" aria-hidden="true">夏</div>
+          <div class="author-body">
+            <h3>林知夏 <small>出镜表达 / 情绪管理</small></h3>
+            <div class="author-stats"><span>作品 <b>39</b></span><span>粉丝 <b>6.8 万</b></span></div>
+            <p>人体美模特出身，现为平台特邀表达教练。分享镜头前的状态调节、表情管理与沟通话术，强调“先照顾好自己，再完成一次表达”。</p>
+            <button type="button" class="author-more author-pop" data-author="林知夏">查看作者档案</button>
+          </div>
+        </article>
+        <article class="author-card">
+          <div class="avatar av6" aria-hidden="true">白</div>
+          <div class="author-body">
+            <h3>谈一白 <small>影调后期 / 视觉美学</small></h3>
+            <div class="author-stats"><span>作品 <b>33</b></span><span>粉丝 <b>3.7 万</b></span></div>
+            <p>视觉后期师，专注黑白影调与低饱和色彩处理。教程强调可验证的对比数据，擅长把“高级感”拆解成曲线、噪点与细节保留的具体选择。</p>
+            <button type="button" class="author-more author-pop" data-author="谈一白">查看作者档案</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S6 用户评价 + 评分摘要 ===== -->
+  <section class="sec sec-alt" id="reviews" aria-labelledby="reviewTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="reviewTitle">用户口碑 · 人体美模特社区真实评价</h2>
+          <p class="sub">来自创作者、出镜者与合作品牌的反馈，平台按季度汇总公开。</p>
+        </div>
+        <span class="more-link" style="cursor:default">综合评分 4.9 / 5</span>
+      </div>
+      <div class="cmt-grid">
+        <article class="cmt-card">
+          <div class="cmt-top"><span class="cmt-av" style="background:#b0486b">陈</span><strong>陈栎</strong><time>2026-11-28</time></div>
+          <div class="score">★★★★★ <b>5.0</b></div>
+          <p>按平台那期侧光教学调整了主灯位置，成片质感提升非常明显。参数写得很实，不是那种只讲感觉的教学。</p>
+        </article>
+        <article class="cmt-card">
+          <div class="cmt-top"><span class="cmt-av" style="background:#c08a3e">许</span><strong>许一诺</strong><time>2026-11-24</time></div>
+          <div class="score">★★★★☆ <b>4.5</b></div>
+          <p>作为第一次出镜的模特，最喜欢平台的分级呈现说明，开拍前就知道成片会怎么被使用，心理压力小了很多。</p>
+        </article>
+        <article class="cmt-card">
+          <div class="cmt-top"><span class="cmt-av" style="background:#6d5a8f">方</span><strong>方野</strong><time>2026-11-19</time></div>
+          <div class="score">★★★★★ <b>5.0</b></div>
+          <p>形体短片的三天工作流那期我看了两遍，直接照搬了分镜模板，拍摄效率至少提升三成，期待更多幕后内容。</p>
+        </article>
+        <article class="cmt-card">
+          <div class="cmt-top"><span class="cmt-av" style="background:#4d7a72">罗</span><strong>罗安然</strong><time>2026-11-15</time></div>
+          <div class="score">★★★★☆ <b>4.0</b></div>
+          <p>内容质量很好，就是部分课程希望再多一点模特视角的解说，现在更偏摄影向，两边平衡一点会更好。</p>
+        </article>
+        <article class="cmt-card">
+          <div class="cmt-top"><span class="cmt-av" style="background:#b0603a">程</span><strong>程亦舟</strong><time>2026-11-10</time></div>
+          <div class="score">★★★★★ <b>5.0</b></div>
+          <p>我们是做布光器材的品牌，和平台合作了一期实测内容，创作者的数据很专业，后续已有客户明确提到这条视频。</p>
+        </article>
+        <article class="cmt-card">
+          <div class="cmt-top"><span class="cmt-av" style="background:#5a6d9c">叶</span><strong>叶知秋</strong><time>2026-11-06</time></div>
+          <div class="score">★★★★★ <b>4.8</b></div>
+          <p>社区氛围很干净，评论区讨论姿态和光线，不是评头论足。这一点对刚开始接触形体拍摄的人特别重要。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== S7 辅助区：企业动态 + 合作品牌 + FAQ ===== -->
+  <section class="sec" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="newsTitle">企业动态 · 官方发布与内容更新</h2>
+          <p class="sub">平台运营、规则更新与线下活动的公开记录。</p>
+        </div>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time>2026-11-27</time>
+          <h3>「身体叙事·2026 影像季」征片启动</h3>
+          <p>新增 3 个高清投稿单元，签约创作者可获得拍摄场地与灯光设备支持，报名截止 12 月 20 日。</p>
+        </article>
+        <article class="news-item">
+          <time>2026-11-18</time>
+          <h3>内容分级规范 2.0 正式上线</h3>
+          <p>细化形体类作品的呈现分级与署名要求，新增出镜者一键申诉入口，审核响应时间缩短至 48 小时。</p>
+        </article>
+        <article class="news-item">
+          <time>2026-11-05</time>
+          <h3>光影形体工作坊第 12 期开放报名</h3>
+          <p>两天线下实操，覆盖单光源布光、姿态引导与成片评审，限额 24 人，报名需提交个人作品集。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt" id="partners" aria-labelledby="partnerTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="partnerTitle">合作品牌 · 与专业伙伴共建内容生态</h2>
+          <p class="sub">器材、场地与制作机构长期合作，联合出品原创高清内容。</p>
+        </div>
+      </div>
+      <div class="partner-wall">
+        <div class="partner">明光灯具</div>
+        <div class="partner">北岸影棚</div>
+        <div class="partner">拾光影像制作</div>
+        <div class="partner">素线服饰</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head" style="justify-content:center;text-align:center">
+        <div style="width:100%">
+          <h2 id="faqTitle" style="display:inline-block;text-align:left">帮助中心 · 人体美模特常见问题</h2>
+          <p class="sub" style="text-align:left;display:inline-block">关于投稿、审核、合作与隐私的高频疑问，点击展开查看。</p>
+        </div>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>在平台投稿人体美模特内容，需要满足哪些条件？</summary>
+          <p>投稿者须拥有作品的完整版权或已获得出镜者书面授权，作品需为原创高清内容，并在发布时填写摄影、模特、灯光与后期署名。涉及形体类作品还需选择对应的呈现分级，通过审核后即可上线。</p>
+        </details>
+        <details>
+          <summary>平台如何判定内容是否越界？</summary>
+          <p>审核以“主题必要性、光线与构图表达、出镜者授权完整性”三项为核心。我们更看重作品是否有明确的创作意图与叙事结构，单纯的展示型内容会被要求补充说明或调整呈现方式。</p>
+        </details>
+        <details>
+          <summary>出镜者如何管理自己的影像授权？</summary>
+          <p>出镜者可在作品页发起授权核验，平台核对后对授权范围进行标注。若出镜者希望撤回授权，可通过申诉入口提交，审核团队在 48 小时内处理并同步下架相关作品。</p>
+        </details>
+        <details>
+          <summary>创作者扶持计划的支持力度如何？</summary>
+          <p>每季入选的创作者可获得场地与灯光设备支持、平台首页推荐位以及与合作品牌联合出品的机会。影像季期间另设新人单元，首次投稿且通过审核的作品可参与新人榜评选。</p>
+        </details>
+        <details>
+          <summary>品牌方如何与平台开展内容合作？</summary>
+          <p>可以通过页面底部的联系邮箱提交合作需求，说明产品品类、目标内容方向与预算区间。我们会在 5 个工作日内回复，并匹配合适的创作者共同完成方案。</p>
+        </details>
+        <details>
+          <summary>作品被误判或审核未通过，可以申诉吗？</summary>
+          <p>可以。作者可在作品管理页提交申诉并补充说明材料，平台会安排另一位审核人员复核。复核结果将在 48 小时内反馈，如仍有异议可申请人工复审。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===== S8 页脚 ===== -->
+<footer>
+  <div class="wrap">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <div class="brand" style="gap:11px">
+          <span class="brand-mark" aria-hidden="true">形</span>
+          <span class="brand-name">形体叙事<span>BODY NARRATIVE</span></span>
+        </div>
+        <p>形体叙事官方网站，专注人体美模特垂直领域的原创高清视频与创作者社区。我们以专业标准与真实表达，持续运营值得信赖的形体影像内容生态。</p>
+      </div>
+      <div class="footer-col">
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#features">精品内容</a></li>
+          <li><a href="#analysis">关键词解析</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>平台服务</h4>
+        <ul>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#partners">合作品牌</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#topics">报名与投稿</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="#faq">商务合作咨询</a></li>
+          <li><a href="#faq">内容授权说明</a></li>
+          <li><a href="#reviews">社区反馈</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom wrap" style="width:100%">
+      <span>© 2026 形体叙事（人体美模特内容平台）官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：沪ICP备2026018866号 · 内容分级与授权规范已公示</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Toast -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 通用弹窗：投稿 / 分享 / 评论 / 作者 / 报名 -->
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button type="button" class="close-x" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">投稿作品</h3>
+    <p class="mhint" id="modalHint">请填写基本信息，平台将在 3 个工作日内回复审核结果。</p>
+    <div id="modalBody"></div>
+    <div class="modal-btns">
+      <button type="button" class="btn-ghost" id="modalCancel">取消</button>
+      <button type="button" class="btn-primary" id="modalOk">提交</button>
+    </div>
+  </div>
+</div>
+
+<!-- 回到顶部 -->
+<button type="button" class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ============ 移动端导航 ============ */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 820){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ============ Toast ============ */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ============ 搜索前端反馈 ============ */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchFeedback = document.getElementById('searchFeedback');
+  var searchPool = [
+    '侧光布光 · 苏砚', '基础形体训练 · 林鹤', '形体短片工作流 · 周见山',
+    '自然光实测 · 沈屿', '镜头前表达 · 林知夏', '黑白影调后期 · 谈一白',
+    '身体叙事影像季', '内容分级规范 2.0', '光影形体工作坊'
+  ];
+  function doSearch(){
+    var q = searchInput.value.trim();
+    if(!q){
+      searchFeedback.textContent = '请输入关键词，例如“布光”“姿态”“工作坊”。';
+      searchFeedback.classList.add('show');
+      return;
+    }
+    var hits = searchPool.filter(function(item){
+      return item.indexOf(q) > -1 || q.indexOf(item.split(' · ')[0]) > -1;
+    });
+    if(hits.length){
+      searchFeedback.innerHTML = '找到 <b>' + hits.length + '</b> 条与“' + q + '”相关的内容：' + hits.join('　|　');
+    }else{
+      searchFeedback.innerHTML = '暂未找到与“' + q + '”完全匹配的内容，已为你推荐：<b>侧光布光 · 苏砚</b>、<b>基础形体训练 · 林鹤</b>。';
+    }
+    searchFeedback.classList.add('show');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* ============ 点赞 / 收藏 ============ */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count') || '0', 10);
+      var liked = btn.classList.toggle('liked');
+      var num = liked ? base + 1 : base;
+      var b = btn.querySelector('b');
+      if(b){ b.textContent = num.toLocaleString('en-US'); }
+      else { btn.textContent = (liked ? '已赞 ' : '点赞 ') ; }
+      if(!b){ btn.textContent = (liked ? '已赞 ' : '点赞 ') + num.toLocaleString('en-US'); }
+      toast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.innerHTML = saved ? '♥ 已收藏' : '♢ 收藏';
+      toast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* ============ 回到顶部 ============ */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ============ 弹窗系统 ============ */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalHint = document.getElementById('modalHint');
+  var modalBody = document.getElementById('modalBody');
+  var modalOk = document.getElementById('modalOk');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalClose = document.getElementById('modalClose');
+  var lastFocus = null;
+
+  function openModal(title, hint, bodyHTML, okText){
+    lastFocus = document.activeElement;
+    modalTitle.textContent = title;
+    modalHint.textContent = hint || '';
+    modalBody.innerHTML = bodyHTML || '';
+    modalOk.textContent = okText || '提交';
+    mask.classList.add('show');
+    setTimeout(function(){
+      var first = modalBody.querySelector('input,textarea');
+      if(first){ first.focus(); }
+    }, 60);
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    if(lastFocus && lastFocus.focus){ lastFocus.focus(); }
+  }
+  modalClose.addEventListener('click', closeModal);
+  modalCancel.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask){ closeModal(); } });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')){ closeModal(); }
+  });
+
+  /* 投稿 */
+  var submitHTML =
+    '<div class="field"><label for="fTitle">作品标题</label><input id="fTitle" type="text" placeholder="例如：单光源形体练习第 03 号"></div>' +
+    '<div class="field"><label for="fAuthor">创作者昵称</label><input id="fAuthor" type="text" placeholder="请输入你的昵称"></div>' +
+    '<div class="field"><label for="fLink">作品链接或说明</label><textarea id="fLink" rows="3" placeholder="简述拍摄主题、布光方式与出镜者授权情况"></textarea></div>';
+
+  function openSubmit(){
+    openModal('投稿作品', '请填写基本信息，平台将在 3 个工作日内回复审核结果。', submitHTML, '提交投稿');
+  }
+  document.getElementById('submitTop').addEventListener('click', openSubmit);
+  document.getElementById('heroSubmit').addEventListener('click', openSubmit);
+
+  /* 报名 */
+  document.getElementById('joinTopic').addEventListener('click', function(){
+    openModal('报名参与影像季', '提交后我们会发送选题说明与拍摄指引，名额有限。',
+      '<div class="field"><label for="jName">称呼</label><input id="jName" type="text" placeholder="请输入你的称呼"></div>' +
+      '<div class="field"><label for="jUnit">意向单元</label><input id="jUnit" type="text" placeholder="例如：身体与光 45° 侧光再创作"></div>',
+      '提交报名');
+  });
+
+  /* 作者档案弹窗 */
+  var authorData = {
+    '苏砚': {field:'形体摄影 / 布光', works:'86 件', fans:'9.2 万', bio:'前商业影棚灯光师，专注单光源形体塑造，课程以参数准确、步骤清晰著称，是平台棚拍教学系列的主力创作者。'},
+    '林鹤': {field:'姿态训练 / 模特指导', works:'64 件', fans:'7.6 万', bio:'从事形体训练指导九年，擅长把抽象的姿态要求拆成可重复的日常练习，课程强调呼吸与重心的配合。'},
+    '周见山': {field:'导演 / 幕后记录', works:'52 件', fans:'5.9 万', bio:'独立短片导演，擅长用幕后纪录呈现一支形体短片从企划到成片的完整路径，是平台行业观察栏目的常驻作者。'},
+    '沈屿': {field:'自然光 / 城市探索', works:'47 件', fans:'4.4 万', bio:'常年在天台与旧厂房之间寻找光线的城市记录者，习惯标注拍摄时间与天气数据，让影像可被复现。'},
+    '林知夏': {field:'出镜表达 / 情绪管理', works:'39 件', fans:'6.8 万', bio:'人体美模特出身，现为平台特邀表达教练，分享镜头前状态调节与沟通话术，强调先照顾好自己。'},
+    '谈一白': {field:'影调后期 / 视觉美学', works:'33 件', fans:'3.7 万', bio:'视觉后期师，专注黑白影调与低饱和色彩处理，教程强调可验证的对比数据，把高级感拆成具体选择。'}
+  };
+  document.querySelectorAll('.author-pop').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.getAttribute('data-author');
+      var d = authorData[name];
+      if(!d){ return; }
+      openModal(name + ' · 作者档案', '平台签约创作者，合作请通过页面底部联系方式提交需求。',
+        '<p style="font-size:13.5px;color:#5c4c55;line-height:1.9"><b>擅长领域：</b>' + d.field +
+        '<br><b>作品数：</b>' + d.works + '　<b>粉丝数：</b>' + d.fans +
+        '<br><b>简介：</b>' + d.bio + '</p>',
+        '关注该创作者');
+    });
+  });
+
+  /* 分享 / 评论 */
+  function shareHTML(title){
+    return '<div class="field"><label>作品</label><div style="font-size:13.5px;color:#5c4c55;background:#faf4f6;border:1px solid #e7d6dd;border-radius:10px;padding:10px 12px">' + title + '</div></div>' +
+      '<p class="mhint" style="margin-bottom:8px">复制链接或选择分享渠道：</p>' +
+      '<div class="share-row"><button type="button" data-cp>复制链接</button><button type="button" data-wx>微信</button><button type="button" data-wb>微博</button><button type="button" data-qq>QQ</button></div>';
+  }
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal('分享作品', '把这条原创高清内容分享给同样喜欢形体表达的朋友。', shareHTML(btn.getAttribute('data-share')), '完成分享');
+      modalBody.querySelectorAll('[data-cp]').forEach(function(b){
+        b.addEventListener('click', function(){
+          var text = '形体叙事 · ' + btn.getAttribute('data-share') + ' https://xingxushishi.example/video/light-45';
+          if(navigator.clipboard && navigator.clipboard.writeText){
+            navigator.clipboard.writeText(text).then(function(){ toast('链接已复制'); }, function(){ toast('复制失败，请手动复制'); });
+          }else{
+            toast('当前环境不支持自动复制');
+          }
+        });
+      });
+      modalBody.querySelectorAll('[data-wx],[data-wb],[data-qq]').forEach(function(b){
+        b.addEventListener('click', function(){ toast('已生成分享提示，请前往对应客户端粘贴'); });
+      });
+    });
+  });
+
+  var commentHTML =
+    '<div class="field"><label for="cName">昵称</label><input id="cName" type="text" placeholder="请输入昵称"></div>' +
+    '<div class="field"><label for="cText">评论内容</label><textarea id="cText" rows="3" placeholder="聊聊你对这条内容的看法，理性友善交流"></textarea></div>';
+  document.querySelectorAll('[data-comment]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal('发表评论', '评论将展示在作品页，请遵守社区规范。', commentHTML, '发布评论');
+    });
+  });
+
+  /* 弹窗确认 */
+  modalOk.addEventListener('click', function(){
+    var title = modalTitle.textContent;
+    if(title.indexOf('作者档案') > -1){
+      closeModal(); toast('已关注该创作者'); return;
+    }
+    if(title === '分享作品'){ closeModal(); toast('分享面板已关闭'); return; }
+    var inputs = modalBody.querySelectorAll('input,textarea');
+    var empty = false;
+    inputs.forEach(function(el){ if(!el.value.trim()){ empty = true; } });
+    if(inputs.length && empty){
+      toast('请完整填写后再提交');
+      return;
+    }
+    closeModal();
+    toast(title === '发表评论' ? '评论已提交，审核后展示' : '提交成功，平台将在 3 个工作日内反馈');
+  });
+
+  /* ============ 数字滚动 ============ */
+  var counters = document.querySelectorAll('.data-cell strong');
+  var counted = false;
+  function runCounters(){
+    if(counted) return;
+    var rect = counters[0].getBoundingClientRect();
+    if(rect.top < window.innerHeight - 60){
+      counted = true;
+      counters.forEach(function(el){
+        var raw = el.textContent.replace(/[^0-9.]/g, '');
+        var target = parseFloat(raw);
+        var hasDecimal = raw.indexOf('.') > -1;
+        var suffix = el.querySelector('span');
+        var start = 0, dur = 900, t0 = performance.now();
+        function tick(t){
+          var p = Math.min((t - t0) / dur, 1);
+          var val = target * (1 - Math.pow(1 - p, 3));
+          var out = hasDecimal ? val.toFixed(1) : Math.round(val).toLocaleString('en-US');
+          el.textContent = out;
+          if(suffix){ el.appendChild(suffix); }
+          if(p < 1){ requestAnimationFrame(tick); }
+        }
+        requestAnimationFrame(tick);
+      });
+    }
+  }
+  window.addEventListener('scroll', runCounters, {passive:true});
+  window.addEventListener('load', runCounters);
+})();
+</script>
+</body>
+  </html>
